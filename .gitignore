@@ -4,10 +4,6 @@
 
 # FX 分钟级数据产物（parquet/zip 太大，不入库）
 *.parquet
-data/mktdata/fx/_cache_histdata/
-# 数据实际存放在 /Users/Shared/data/mkt/intraday/fx/，仓库里是软链
-data/mktdata/fx/histdata
-data/mktdata/fx/_cache_histdata
 
 # 凭据（TrueFX 账号、Databento key 等）—— 绝不入库
 .truefx_cred
